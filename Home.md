@@ -1,1 +1,1 @@
-Welcome to the terraform-provider-snowflake wiki!
+Welcome to the Terraform-Provider-Snowflake wiki!
